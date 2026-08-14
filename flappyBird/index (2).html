@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='34' rx='9' ry='6' fill='%23f4a11d' transform='rotate(-20 32 34)'/%3E%3Cellipse cx='32' cy='32' rx='18' ry='16' fill='%23ffc93c'/%3E%3Ccircle cx='40' cy='25' r='3.2' fill='%231a1a1a'/%3E%3Cpath d='M48 28 L60 32 L48 37 Z' fill='%23ef476f'/%3E%3C/svg%3E">
+<title>Flappy Geo — Original Flappy Bird-style Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-wrapper">
+
+    <canvas id="game-canvas" width="400" height="600"></canvas>
+
+    <!-- Live score, shown only during play -->
+    <div id="hud">
+      <span id="score-display">0</span>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="overlay">
+      <h1 class="title">Flappy&nbsp;Geo</h1>
+      <p class="subtitle">Tap, click, or press Space / ↑ to flap</p>
+      <div class="bird-preview">
+        <div class="preview-bird"></div>
+      </div>
+      <button id="start-btn" class="btn">Start Game</button>
+      <p class="best-line">Best: <span id="start-best">0</span></p>
+    </div>
+
+    <!-- Game Over Screen -->
+    <div id="gameover-screen" class="overlay hidden">
+      <h1 class="title">Game Over</h1>
+      <div class="score-box">
+        <p>Final Score</p>
+        <span id="final-score">0</span>
+      </div>
+      <div class="score-box">
+        <p>Best Score</p>
+        <span id="best-score">0</span>
+      </div>
+      <button id="restart-btn" class="btn">Restart</button>
+    </div>
+
+  </div>
+
+<script src="game.js"></script>
+</body>
+</html>
